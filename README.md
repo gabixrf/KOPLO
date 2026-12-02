@@ -16,4 +16,4 @@
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/Davi161108/Koplo-IA](https://github.com/Davi161108/Koplo-IA)
+   https://github.com/gabixrf/KOPLO.git
